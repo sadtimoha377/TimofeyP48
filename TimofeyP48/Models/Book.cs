@@ -1,0 +1,18 @@
+﻿namespace TimofeyP48.Models;
+
+public class Book
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = "";
+    public string Author { get; set; } = "";
+    public string Genre { get; set; } = "";
+    public decimal Price { get; set; }
+    public decimal Cost { get; set; }
+
+    public decimal Profit => Price - Cost;
+
+    public decimal GetProfit()
+    {
+        return Price - Cost;
+    }
+}

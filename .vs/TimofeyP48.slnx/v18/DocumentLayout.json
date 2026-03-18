@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\timofeyp48.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\timofeyp48.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\data\\shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\data\\shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\services\\promotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\services\\promotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\models\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\models\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|c:\\users\\sincirmade\\source\\repos\\timofeyp48\\timofeyp48\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A1F305-9E2B-4047-973E-EC88AB21B215}|TimofeyP48\\TimofeyP48.csproj|solutionrelative:timofeyp48\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SaleService.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\SaleService.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Services\\SaleService.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\SaleService.cs",
+              "RelativeToolTip": "TimofeyP48\\Services\\SaleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:23:52.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TimofeyP48",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\TimofeyP48.csproj",
+              "RelativeDocumentMoniker": "TimofeyP48\\TimofeyP48.csproj",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\TimofeyP48.csproj",
+              "RelativeToolTip": "TimofeyP48\\TimofeyP48.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-18T13:17:58.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PromotionService.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\PromotionService.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Services\\PromotionService.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\PromotionService.cs",
+              "RelativeToolTip": "TimofeyP48\\Services\\PromotionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:23:44.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Program.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Program.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Program.cs",
+              "RelativeToolTip": "TimofeyP48\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwEkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:03:20.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\CustomerService.cs",
+              "RelativeToolTip": "TimofeyP48\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:23:31.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\ReportService.cs",
+              "RelativeToolTip": "TimofeyP48\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:22:16.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Book.cs",
+              "RelativeToolTip": "TimofeyP48\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:17:47.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Services\\BookService.cs",
+              "RelativeToolTip": "TimofeyP48\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:23:23.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Data\\ShopContext.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Data\\ShopContext.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Data\\ShopContext.cs",
+              "RelativeToolTip": "TimofeyP48\\Data\\ShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:21:36.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Sale.cs",
+              "RelativeToolTip": "TimofeyP48\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:17:50.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Promotion.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Promotion.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Models\\Promotion.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Promotion.cs",
+              "RelativeToolTip": "TimofeyP48\\Models\\Promotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:17:48.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "TimofeyP48\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\sincirmade\\source\\repos\\TimofeyP48\\TimofeyP48\\Models\\Customer.cs",
+              "RelativeToolTip": "TimofeyP48\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:17:47.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
